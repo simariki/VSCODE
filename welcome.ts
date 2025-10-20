@@ -1,2 +1,2 @@
-const welcome = "TypeScriptへようこそ";
+const welcome = "TypeScriptへようこそ!!";
 console.log(welcome);
